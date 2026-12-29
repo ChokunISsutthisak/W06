@@ -1,0 +1,15 @@
+{
+  "requester_type": "student",
+  "requester_id": "6512345678",
+  "requester_name": "สมชาย ใจดี",
+  "faculty": "คณะวิทยาศาสตร์",
+  "email": "somchai.j@example.ac.th",
+  "phone": "0812345678",
+  "room_code": "SC-201",
+  "booking_date": "2027-03-15",
+  "start_time": "09:00",
+  "end_time": "12:00",
+  "attendees": 40,
+  "purpose": "จัดกิจกรรมติววิชาแคลคูลัส",
+  "equipment": ["projector", "microphone"]
+}
